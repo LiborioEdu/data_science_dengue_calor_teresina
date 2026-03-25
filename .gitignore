@@ -1,0 +1,9 @@
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.csv
+*.html
+.venv/
+__pycache__/
